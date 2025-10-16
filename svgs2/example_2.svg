@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="200">
+  <rect width="400" height="200" fill="lightblue" stroke="black" />
+  <text x="50" y="100" font-size="24" fill="black">SVG with JS</text>
+  <script type="text/javascript"><![CDATA[
+    
+    alert('Hello from embedded JavaScript!');
+    console.log('SVG script executed');
+    
+  ]]></script>
+</svg>
